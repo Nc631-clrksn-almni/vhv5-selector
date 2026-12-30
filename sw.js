@@ -1,5 +1,5 @@
 // Bump this version when deploying changes to any cached file.
-const cacheName = "vhv5-selector-v3";
+const cacheName = "vhv5-selector-v4";
 const assets = [
   "./",
   "./selector.js",
@@ -37,7 +37,9 @@ self.addEventListener("install", (event) => {
               }),
           ),
         ),
-      ),
+      )
+      // Promote the complete release without waiting for all tabs to close.
+      .then(() => self.skipWaiting()),
   );
 });
 self.addEventListener("activate", (event) => {
