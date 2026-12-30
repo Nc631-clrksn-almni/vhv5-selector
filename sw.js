@@ -1,5 +1,5 @@
-﻿const cacheName = 'vhv5-selector-v1';
-const assets = ['./', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+﻿const cacheName = 'vhv5-selector-v2';
+const assets = ['./', './manifest.webmanifest', './vhv5-180.png', './vhv5-192.png', './vhv5-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(assets)));
 });
